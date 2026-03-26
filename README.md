@@ -16,6 +16,7 @@ blog to the most popular websites in the world. PHP is distributed under the
 
 [![Test](https://github.com/php/php-src/actions/workflows/test.yml/badge.svg)](https://github.com/php/php-src/actions/workflows/test.yml)
 [![Fuzzing Status](https://oss-fuzz-build-logs.storage.googleapis.com/badges/php.svg)](https://issues.oss-fuzz.com/issues?q=project:php)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2Fphp-src.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2Fphp-src?ref=badge_shield)
 
 ## Documentation
 
@@ -170,3 +171,7 @@ contribute:
 
 For the list of people who've put work into PHP, please see the
 [PHP credits page](https://www.php.net/credits.php).
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2Fphp-src.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2Fphp-src?ref=badge_large)
